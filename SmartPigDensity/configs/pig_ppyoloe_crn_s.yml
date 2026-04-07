@@ -1,0 +1,14 @@
+_BASE_: [
+  './pig_coco_detection.yml',
+  '../third_party/PaddleDetection/configs/runtime.yml',
+  '../third_party/PaddleDetection/configs/ppyoloe/_base_/optimizer_300e.yml',
+  '../third_party/PaddleDetection/configs/ppyoloe/_base_/ppyoloe_crn.yml',
+  '../third_party/PaddleDetection/configs/ppyoloe/_base_/ppyoloe_reader.yml',
+]
+
+log_iter: 20
+snapshot_epoch: 5
+weights: output/pig_ppyoloe_crn_s/model_final
+pretrain_weights: https://paddledet.bj.bcebos.com/models/pretrained/CSPResNetb_s_pretrained.pdparams
+depth_mult: 0.33
+width_mult: 0.50

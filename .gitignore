@@ -7,10 +7,20 @@ __pycache__/
 .venv/
 venv/
 env/
+.venv-paddle/
 
 data/
 runs/
+checkpoints/
+fruits360_tmp/
+fruits360_100_tmp/
+BamaPig2D/
+third_party/
 
 *.pdparams
 *.pdopt
+*.pt
+*.pth
+*.zip
 *.log
+*_cookies.txt

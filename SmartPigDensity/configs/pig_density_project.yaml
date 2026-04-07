@@ -1,0 +1,13 @@
+dataset_root: C:\Users\ZZH\PycharmProjects\SmartPigDensity\data
+annotation_files:
+  train: annotations/train.json
+  val: annotations/val.json
+  test: annotations/test.json
+image_dirs:
+  train: images/dev/images
+  val: images/dev/images
+  test: images/test/images
+category: pig
+framework: PaddlePaddle
+toolkit: PaddleDetection
+recommended_model_family: PP-YOLOE

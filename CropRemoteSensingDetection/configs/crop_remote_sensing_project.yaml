@@ -1,0 +1,20 @@
+dataset_root: C:\Users\ZZH\PycharmProjects\CropRemoteSensingDetection\data
+train_dir: train
+val_dir: val
+test_dir: test
+labels_file: labels.txt
+task_type: classification
+framework: PaddlePaddle
+recommended_model_family: MobileNetV3
+class_names:
+- AnnualCrop
+- Forest
+- HerbaceousVegetation
+- Highway
+- Industrial
+- Pasture
+- PermanentCrop
+- Residential
+- River
+- SeaLake
+source_dataset: timm/eurosat-rgb

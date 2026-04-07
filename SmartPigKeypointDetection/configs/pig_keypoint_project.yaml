@@ -1,0 +1,21 @@
+﻿dataset_root: C:/Users/ZZH/PycharmProjects/SmartPigKeypointDetection/data
+annotation_files:
+  train: annotations/keypoint_train.json
+  val: annotations/keypoint_val.json
+  test: annotations/keypoint_test.json
+image_dirs:
+  train: images/train
+  val: images/val
+  test: images/test
+category: pig
+num_keypoints: 6
+keypoint_names:
+  - nose
+  - left_ear
+  - right_ear
+  - shoulder
+  - back
+  - tail_root
+recommended_model_family: PP-TinyPose
+framework: PaddlePaddle
+toolkit: PaddleDetection
